@@ -169,5 +169,42 @@ namespace apiRESTBdUsuarioTADS.Controllers
             // Salida  del objeto configurado
             return objRespuesta;
         }
+        // Endpoint para consulta tipo de usuario vwTipoUsuario
+        [HttpGet]
+        [Route("tads/usuario/vwtipousuario")]
+        public clsApiStatus vwTipoUsuario()
+        {
+            // -----------------------
+            clsApiStatus objRespuesta = new clsApiStatus();
+            JObject jsonResp = new JObject();
+            // -----------------------
+            DataSet ds = new DataSet();
+            try
+            {
+                clsUsuario objUsuario = new clsUsuario();
+                ds = objUsuario.vwTipoUsuario();
+                // Configuración del objeto de salida
+                objRespuesta.statusExec = true;
+                objRespuesta.ban = ds.Tables[0].Rows.Count;
+                objRespuesta.msg = "Consulta de tipo de usuario exitosa";
+                // Migración del ds(DataSet) al objeto Json
+                string jsonString = JsonConvert.SerializeObject(ds.Tables[0], Formatting.Indented);
+                jsonResp = JObject.Parse($"{{\"{ds.Tables[0].TableName}\": {jsonString}}}");
+                // DataSet migrado, se envía clsApiStatus
+                objRespuesta.datos = jsonResp;
+            }
+            catch (Exception ex)
+            {
+                // Configuración del objeto de salida
+                objRespuesta.statusExec = false;
+                objRespuesta.msg =
+                    "Fallo en consulta Tipo - Usuario ...";
+                objRespuesta.ban = -1;
+                jsonResp.Add("msgData", ex.Message.ToString());
+                objRespuesta.datos = jsonResp;
+            }
+            // Salida  del objeto configurado
+            return objRespuesta;
+        }
     }
 }

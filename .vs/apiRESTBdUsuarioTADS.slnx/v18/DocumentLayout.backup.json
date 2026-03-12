@@ -3,11 +3,11 @@
   "WorkspaceRootPath": "C:\\Users\\derek\\OneDrive\\Escritorio\\WorkSpace\\Ingenier\u00EDa\\VisualStudioCommunity\\Pr\u00E1cticas\\apiRESTBdUsuarioTADS\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{74DDDF9F-407C-4AC8-8FE3-449C5E1531FE}|apiRESTBdUsuarioTADS\\apiRESTBdUsuarioTADS.csproj|C:\\Users\\derek\\OneDrive\\Escritorio\\WorkSpace\\Ingenier\u00EDa\\VisualStudioCommunity\\Pr\u00E1cticas\\apiRESTBdUsuarioTADS\\apirestbdusuariotads\\controllers\\usuariocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{74DDDF9F-407C-4AC8-8FE3-449C5E1531FE}|apiRESTBdUsuarioTADS\\apiRESTBdUsuarioTADS.csproj|c:\\users\\derek\\onedrive\\escritorio\\workspace\\ingenier\u00EDa\\visualstudiocommunity\\pr\u00E1cticas\\apirestbdusuariotads\\apirestbdusuariotads\\controllers\\usuariocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{74DDDF9F-407C-4AC8-8FE3-449C5E1531FE}|apiRESTBdUsuarioTADS\\apiRESTBdUsuarioTADS.csproj|solutionrelative:apirestbdusuariotads\\controllers\\usuariocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{74DDDF9F-407C-4AC8-8FE3-449C5E1531FE}|apiRESTBdUsuarioTADS\\apiRESTBdUsuarioTADS.csproj|c:\\users\\derek\\onedrive\\escritorio\\workspace\\ingenier\u00EDa\\visualstudiocommunity\\pr\u00E1cticas\\apirestbdusuariotads\\apirestbdusuariotads\\models\\clsusuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{74DDDF9F-407C-4AC8-8FE3-449C5E1531FE}|apiRESTBdUsuarioTADS\\apiRESTBdUsuarioTADS.csproj|C:\\Users\\derek\\OneDrive\\Escritorio\\WorkSpace\\Ingenier\u00EDa\\VisualStudioCommunity\\Pr\u00E1cticas\\apiRESTBdUsuarioTADS\\apirestbdusuariotads\\models\\clsusuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{74DDDF9F-407C-4AC8-8FE3-449C5E1531FE}|apiRESTBdUsuarioTADS\\apiRESTBdUsuarioTADS.csproj|solutionrelative:apirestbdusuariotads\\models\\clsusuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
@@ -26,8 +26,21 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 1,
+          "SelectedChildIndex": 0,
           "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "UsuarioController.cs",
+              "DocumentMoniker": "C:\\Users\\derek\\OneDrive\\Escritorio\\WorkSpace\\Ingenier\u00EDa\\VisualStudioCommunity\\Pr\u00E1cticas\\apiRESTBdUsuarioTADS\\apiRESTBdUsuarioTADS\\Controllers\\UsuarioController.cs",
+              "RelativeDocumentMoniker": "apiRESTBdUsuarioTADS\\Controllers\\UsuarioController.cs",
+              "ToolTip": "C:\\Users\\derek\\OneDrive\\Escritorio\\WorkSpace\\Ingenier\u00EDa\\VisualStudioCommunity\\Pr\u00E1cticas\\apiRESTBdUsuarioTADS\\apiRESTBdUsuarioTADS\\Controllers\\UsuarioController.cs",
+              "RelativeToolTip": "apiRESTBdUsuarioTADS\\Controllers\\UsuarioController.cs",
+              "ViewState": "AgIAAK8AAAAAAAAAAAAowNIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-27T20:37:28.311Z",
+              "EditorCaption": ""
+            },
             {
               "$type": "Document",
               "DocumentIndex": 3,
@@ -43,26 +56,13 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "UsuarioController.cs",
-              "DocumentMoniker": "C:\\Users\\derek\\OneDrive\\Escritorio\\WorkSpace\\Ingenier\u00EDa\\VisualStudioCommunity\\Pr\u00E1cticas\\apiRESTBdUsuarioTADS\\apiRESTBdUsuarioTADS\\Controllers\\UsuarioController.cs",
-              "RelativeDocumentMoniker": "apiRESTBdUsuarioTADS\\Controllers\\UsuarioController.cs",
-              "ToolTip": "C:\\Users\\derek\\OneDrive\\Escritorio\\WorkSpace\\Ingenier\u00EDa\\VisualStudioCommunity\\Pr\u00E1cticas\\apiRESTBdUsuarioTADS\\apiRESTBdUsuarioTADS\\Controllers\\UsuarioController.cs",
-              "RelativeToolTip": "apiRESTBdUsuarioTADS\\Controllers\\UsuarioController.cs",
-              "ViewState": "AgIAAIYAAAAAAAAAAAAAAIwAAAAtAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-27T20:37:28.311Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
               "DocumentIndex": 1,
               "Title": "clsUsuario.cs",
               "DocumentMoniker": "C:\\Users\\derek\\OneDrive\\Escritorio\\WorkSpace\\Ingenier\u00EDa\\VisualStudioCommunity\\Pr\u00E1cticas\\apiRESTBdUsuarioTADS\\apiRESTBdUsuarioTADS\\Models\\clsUsuario.cs",
               "RelativeDocumentMoniker": "apiRESTBdUsuarioTADS\\Models\\clsUsuario.cs",
               "ToolTip": "C:\\Users\\derek\\OneDrive\\Escritorio\\WorkSpace\\Ingenier\u00EDa\\VisualStudioCommunity\\Pr\u00E1cticas\\apiRESTBdUsuarioTADS\\apiRESTBdUsuarioTADS\\Models\\clsUsuario.cs",
               "RelativeToolTip": "apiRESTBdUsuarioTADS\\Models\\clsUsuario.cs",
-              "ViewState": "AgIAAGcAAAAAAAAAAAAqwIsAAAAWAAAAAAAAAA==",
+              "ViewState": "AgIAAHUAAAAAAAAAAAAuwIgAAAAnAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-02-27T20:35:33Z",
               "EditorCaption": ""
